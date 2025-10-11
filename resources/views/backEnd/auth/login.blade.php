@@ -10,13 +10,17 @@
         <link rel="shortcut icon" href="{{asset($generalsetting->favicon)}}">
 
         <!-- Bootstrap css -->
-        <link href="{{asset('public/backEnd/')}}/assets/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+        <!-- <link href="{{asset('public/backEnd/')}}/assets/css/bootstrap.min.css" rel="stylesheet" type="text/css" /> -->
+        <link href="{{asset('backEnd/')}}/assets/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
         <!-- App css -->
-        <link href="{{asset('public/backEnd/')}}/assets/css/app.min.css" rel="stylesheet" type="text/css" id="app-style"/>
+        <link href="{{asset('backEnd/')}}/assets/css/app.min.css" rel="stylesheet" type="text/css" id="app-style"/>
+        <!-- <link href="{{asset('public/backEnd/')}}/assets/css/app.min.css" rel="stylesheet" type="text/css" id="app-style"/> -->
         <!-- icons -->
-        <link href="{{asset('public/backEnd/')}}/assets/css/icons.min.css" rel="stylesheet" type="text/css" />
+        <link href="{{asset('backEnd/')}}/assets/css/icons.min.css" rel="stylesheet" type="text/css" />
+        <!-- <link href="{{asset('public/backEnd/')}}/assets/css/icons.min.css" rel="stylesheet" type="text/css" /> -->
         <!-- Head js -->
-        <script src="{{asset('public/backEnd/')}}/assets/js/head.js"></script>
+        <script src="{{asset('backEnd/')}}/assets/js/head.js"></script>
+        <!-- <script src="{{asset('public/backEnd/')}}/assets/js/head.js"></script> -->
 
     </head>
 
