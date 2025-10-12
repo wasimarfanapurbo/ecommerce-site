@@ -105,10 +105,10 @@
         <!-- end page -->
 
         <!-- Vendor js -->
-        <script src="{{asset('public/backEnd/')}}/assets/js/vendor.min.js"></script>
-
-        <!-- App js -->
-        <script src="{{asset('public/backEnd/')}}/assets/js/app.min.js"></script>
+        <!-- <script src="{{asset('public/backEnd/')}}/assets/js/vendor.min.js"></script>
+        <script src="{{asset('public/backEnd/')}}/assets/js/app.min.js"></script> -->
+        <script src="{{asset('backEnd/')}}/assets/js/vendor.min.js"></script>
+        <script src="{{asset('backEnd/')}}/assets/js/app.min.js"></script>
         
     </body>
 </html>
